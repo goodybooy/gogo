@@ -5,16 +5,15 @@ qDQArsOmA3rVzzHTE8FlMqsLgVYsoTkc6Hrvh0V0LRQ
 
 roko capital management 2024 quant graduate programme.md github
 
-https://mp.weixin.qq.com/s/ek3K7_O_210sSBXemHaLeQ
+
+
+https://mp.weixin.qq.com/s/GfIqCb5sR4cucJQCD6H1mw
+
+https://mp.weixin.qq.com/s/eY0AnJD3TiyhGVIrqSAb5Q
 
 
 
-* App
-* AI Drag&Drop Oversee _(highlighted)_
-* Merchant Support and Activation
-  * Merchants Listed under Event Expansion
-  * Follow Ups:
-    * HTS
+* * * HTS
       * Activation
     * Gallery Girls
     * DIYRaves
@@ -30,3 +29,5 @@ https://mp.weixin.qq.com/s/ek3K7_O_210sSBXemHaLeQ
     * Clubcoastalsocial
     * Avaryentertainment
     * clubcoastalsocial
+
+
