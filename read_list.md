@@ -1,17 +1,15 @@
 Hub B — Friend B
 
-https://boundary-wrote-reducing-circuit.trycloudflare.com
+https://machinery-routines-ministers-impact.trycloudflare.com
 qDQArsOmA3rVzzHTE8FlMqsLgVYsoTkc6Hrvh0V0LRQ
 
 roko capital management 2024 quant graduate programme.md github
 
 
 
-https://mp.weixin.qq.com/s/GfIqCb5sR4cucJQCD6H1mw
+https://mp.weixin.qq.com/s/WYpsyo1pnOByqwel_00x1A
 
-https://mp.weixin.qq.com/s/eY0AnJD3TiyhGVIrqSAb5Q
-
-
+https://mp.weixin.qq.com/s/WWaXXYhpHpHTlJPoPBXBdw
 
 * * * HTS
       * Activation
