@@ -11,17 +11,22 @@ Christopher Youssef
 
 https://mp.weixin.qq.com/s/vXrWMYfUXKkthfnB2w6FTA
 
-https://mp.weixin.qq.com/s/zFbgkLlUoi8WjHrZ0HtHjg
-
-https://mp.weixin.qq.com/s/ILrGJobcUkeZ_0CkUKV_9g?scene=334
-
-https://mp.weixin.qq.com/s/I4H8pTA2hCDKfC8SYBfy0Q
-
-https://mp.weixin.qq.com/s/BXNdsD8MQj-ZGi0VYM0oxA?scene=334
-
 https://mp.weixin.qq.com/s/wv32uzFrczesfNUHoIUlJQ
 
 https://mp.weixin.qq.com/s/Mm9s4mB1w9csVYclN8Mogg
+
+https://mp.weixin.qq.com/s/0v_V4SViiKwCUHGqiLsZLQ?scene=334
+
+https://mp.weixin.qq.com/s/ZlKOXaZwW2pbcBfsI_l4dg
+
+https://mp.weixin.qq.com/s/yhXSqoLHrN3afjdGvzDAsA
+
+Index Rebalancing Strategies in Fixed Income
+--------------------------------------------
+
+See how fixed income index rebalancing can create opportunities around month-end trading, liquidity and portfolio positioning.
+
+
 
 * * * HTS
       * Activation
@@ -39,8 +44,8 @@ https://mp.weixin.qq.com/s/Mm9s4mB1w9csVYclN8Mogg
     * Clubcoastalsocial
     * Avaryentertainment
     * clubcoastalsocial
-
-
+      
+      
 
 Version:1.0StartHTML:0000000173EndHTML:0000059550StartFragment:0000047054EndFragment:0000059510SourceURL:file:///C:/Users/Good%20PC/Desktop/Knowledge%20Base.docx<style></style>
 
