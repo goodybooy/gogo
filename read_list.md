@@ -5,7 +5,9 @@ qDQArsOmA3rVzzHTE8FlMqsLgVYsoTkc6Hrvh0V0LRQ
 
 roko capital management 2024 quant graduate programme.md github
 
+https://mp.weixin.qq.com/s/2RVkl6LTznMtnSua-YNpqQ
 
+https://mp.weixin.qq.com/s/AlovRJpqznE-qVysdEke8Q?scene=334
 
 Christopher Youssef
 
