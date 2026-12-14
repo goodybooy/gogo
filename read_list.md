@@ -5,11 +5,16 @@ qDQArsOmA3rVzzHTE8FlMqsLgVYsoTkc6Hrvh0V0LRQ
 
 roko capital management 2024 quant graduate programme.md github
 
+<<<<<<< HEAD
 Index Rebalancing Strategies in Fixed Income
 
 See how fixed income index rebalancing can create opportunities around month-end trading, liquidity and portfolio positioning.
 
+=======
+https://mp.weixin.qq.com/s/2RVkl6LTznMtnSua-YNpqQ
+>>>>>>> fbaa546a72fe9af0ea35459696a9752abebfa4a5
 
+https://mp.weixin.qq.com/s/AlovRJpqznE-qVysdEke8Q?scene=334
 
 Christopher Youssef
 
