@@ -12,7 +12,8 @@ See how fixed income index rebalancing can create opportunities around month-end
 
 =======
 https://mp.weixin.qq.com/s/2RVkl6LTznMtnSua-YNpqQ
->>>>>>> fbaa546a72fe9af0ea35459696a9752abebfa4a5
+
+> > > > > > > fbaa546a72fe9af0ea35459696a9752abebfa4a5
 
 https://mp.weixin.qq.com/s/AlovRJpqznE-qVysdEke8Q?scene=334
 
@@ -24,8 +25,25 @@ https://mp.weixin.qq.com/s/ZlKOXaZwW2pbcBfsI_l4dg
 
 https://mp.weixin.qq.com/s/yhXSqoLHrN3afjdGvzDAsA
 
-
 --------------------------------------------
+
+
+
+Version:1.0StartHTML:0000000153EndHTML:0000041169StartFragment:0000039589EndFragment:0000041129SourceURL:file:///E:/New%20Go/One%20Liner.docx<style></style>
+
+**Signalaggregate vs portfolio aggregate**
+
+The TEV ofthe strategy based on combined signals appears to be significantly higher thanthat based on combined strategies. This is because the former strategy issignificantly less diversified than the latter strategy.
+
+**Combiningstrategies:** ESP picksits top $k$ names, EMC picks its top $k$ names. Those two lists overlap onlypartially. Union them at half weight each, and you end up holding **moredistinct bonds** — every name either strategy liked, at reduced weight.
+
+**Combiningsignals:** average thescores first, then take the top $k$ of the composite. You select once, so youhold $k$ bonds. A name that ESP loved and EMC disliked averages to mediocre andnever makes the cut.
+
+Combiningsignals also has a practical advantage because strategies based on signalcombination are likely to have higher returns per unit of transaction cost thanstrategies based on portfolio combination.
+
+
+
+QQQ
 
 Version:1.0StartHTML:0000000161EndHTML:0000231991StartFragment:0000052855EndFragment:0000231951SourceURL:file:///C:/Users/Good%20PC/Desktop/QQQs.docx<style></style>
 
@@ -267,5 +285,3 @@ Optimizer vs Linear (linear sequence is more clear whileoptimizer can do many co
     * clubcoastalsocial
       
       
-
-
