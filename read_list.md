@@ -11,19 +11,18 @@ Index Rebalancing Strategies in Fixed Income
 See how fixed income index rebalancing can create opportunities around month-end trading, liquidity and portfolio positioning.
 
 =======
-https://mp.weixin.qq.com/s/2RVkl6LTznMtnSua-YNpqQ
 
-> > > > > > > fbaa546a72fe9af0ea35459696a9752abebfa4a5
+> > > > > > > 
 
 https://mp.weixin.qq.com/s/AlovRJpqznE-qVysdEke8Q?scene=334
+
+https://mp.weixin.qq.com/s/2RVkl6LTznMtnSua-YNpqQ
 
 Christopher Youssef
 
 https://mp.weixin.qq.com/s/vXrWMYfUXKkthfnB2w6FTA
 
-https://mp.weixin.qq.com/s/ZlKOXaZwW2pbcBfsI_l4dg
 
-https://mp.weixin.qq.com/s/yhXSqoLHrN3afjdGvzDAsA
 
 --------------------------------------------
 
@@ -283,5 +282,3 @@ Optimizer vs Linear (linear sequence is more clear whileoptimizer can do many co
     * Clubcoastalsocial
     * Avaryentertainment
     * clubcoastalsocial
-      
-      
