@@ -27,42 +27,4 @@ https://mp.weixin.qq.com/s/94Wj6aL3zWBWznbbEygzwQ
 
 
 
-high repo, hard to borrow drivers - liquidity
-
-
-
-dealer axe, listing in different venue, truemid
-
-
-
-trace data quality record vs finra vs internal, all trades show up
-
-
-
-screen cheap then what
-
-credit analyst what, to what degree
-
-
-
-new issue concession driving factors, buy secondary
-
-
-
-ig too little return just trade hy
-
-
-
-new issue first settelement extension, free unallocated money
-
-
-
-cp+ tcost assumption vs realistic, realized
-
-
-
-
-
-
-
 
