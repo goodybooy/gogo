@@ -15,9 +15,7 @@ Chripher Yo  sef
 
 
 
-https://mp.weixin.qq.com/s/AlovRJpqznE-qVysdEke8Q?scene=334
 
-https://mp.weixin.qq.com/s/D2LLKwpfv50V299m8bwUHw
 
 https://mp.weixin.qq.com/s/1HHig7dVwAN8c0yIE-2jQw
 
@@ -27,4 +25,4 @@ https://mp.weixin.qq.com/s/94Wj6aL3zWBWznbbEygzwQ
 
 
 
-
+**OIM in IG may reversal, if pure flow move, while HY move should persist OIM weak to IG CDS,**
