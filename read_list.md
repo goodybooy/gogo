@@ -11,18 +11,10 @@ Index Rebalancing Strategies in Fixed Income - See how fixed income index rebala
 
 
 
-Chripher Yo  sef
+Chrs Yo  sef
 
 
 
 
 
-https://mp.weixin.qq.com/s/1HHig7dVwAN8c0yIE-2jQw
 
-https://mp.weixin.qq.com/s/94Wj6aL3zWBWznbbEygzwQ
-
---------------------------------------------
-
-
-
-**OIM in IG may reversal, if pure flow move, while HY move should persist OIM weak to IG CDS,**
